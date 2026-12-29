@@ -1,0 +1,922 @@
+[
+  {
+    "id": 1328,
+    "date": "2024-11-12T18:28:15",
+    "date_gmt": "2024-11-12T18:28:15",
+    "guid": {
+      "rendered": "https://www.electrificationcollaboration.com/contact/"
+    },
+    "modified": "2025-01-19T05:09:48",
+    "modified_gmt": "2025-01-19T05:09:48",
+    "slug": "contact",
+    "status": "publish",
+    "type": "page",
+    "link": "https://www.electrificationcollaboration.com/contact/",
+    "title": {
+      "rendered": "Contact"
+    },
+    "content": {
+      "rendered": "\n<div class=\"wp-block-uagb-container uagb-block-7a261d6f alignfull uagb-is-root-container\"><div class=\"uagb-container-inner-blocks-wrap\">\n<div class=\"wp-block-uagb-advanced-heading uagb-block-265d966e\"><h2 class=\"uagb-heading-text\">Contact us by email at ecteam-ask@googlegroups.com</h2></div>\n</div></div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-layout-grid uagb-block-9be9977d alignfull uagb-is-root-container\"><div class=\"uagb-container-inner-blocks-wrap\">\n<div class=\"wp-block-uagb-advanced-heading uagb-block-629add31\"><h4 class=\"uagb-heading-text\">We would love to help you electrify everything!</h4></div>\n\n\n\n<div class=\"wp-block-uagb-image uagb-block-b2834620 wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-none\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/electric-house-palo-alto-1024x635.jpg ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/electric-house-palo-alto.jpg 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/electric-house-palo-alto.jpg 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/electric-house-palo-alto-1024x635.jpg\" alt=\"\" class=\"uag-image-2471\" width=\"1024\" height=\"635\" title=\"electric-house-palo-alto\" loading=\"lazy\" role=\"img\"/></figure></div>\n\n\n\n<div class=\"wp-block-uagb-advanced-heading uagb-block-7fecb663\"><h2 class=\"uagb-heading-text\">Image from City of Palo Alto  (&nbsp;<a href=\"https://www.cityofpaloalto.org/Departments/Utilities/Sustainability/Electrification\" target=\"_blank\" rel=\"noopener nofollow\" title=\"\">https://www.cityofpaloalto.org/Departments/Utilities/Sustainability/Electrification</a>)</h2></div>\n</div></div>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>Contact us by email at ecteam-ask@googlegroups.com We would love to help you electrify everything! Image from City of Palo Alto (&nbsp;https://www.cityofpaloalto.org/Departments/Utilities/Sustainability/Electrification)</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 40,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "om_disable_all_campaigns": false,
+      "_uag_custom_page_level_css": "",
+      "_monsterinsights_skip_tracking": false,
+      "site-sidebar-layout": "no-sidebar",
+      "site-content-layout": "page-builder",
+      "ast-site-content-layout": "full-width-container",
+      "site-content-style": "unboxed",
+      "site-sidebar-style": "unboxed",
+      "ast-global-header-display": "",
+      "ast-banner-title-visibility": "",
+      "ast-main-header-display": "",
+      "ast-hfb-above-header-display": "",
+      "ast-hfb-below-header-display": "",
+      "ast-hfb-mobile-header-display": "",
+      "site-post-title": "disabled",
+      "ast-breadcrumbs-content": "",
+      "ast-featured-img": "disabled",
+      "footer-sml-layout": "",
+      "theme-transparent-header-meta": "enabled",
+      "adv-header-id-meta": "",
+      "stick-header-meta": "",
+      "header-above-stick-meta": "",
+      "header-main-stick-meta": "",
+      "header-below-stick-meta": "",
+      "astra-migrate-meta-layouts": "set",
+      "ast-page-background-enabled": "default",
+      "ast-page-background-meta": {
+        "desktop": {
+          "background-color": "var(--ast-global-color-4)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "tablet": {
+          "background-color": "",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "mobile": {
+          "background-color": "",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        }
+      },
+      "ast-content-background-meta": {
+        "desktop": {
+          "background-color": "var(--ast-global-color-5)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "tablet": {
+          "background-color": "var(--ast-global-color-5)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "mobile": {
+          "background-color": "var(--ast-global-color-5)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        }
+      },
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-1328",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "aioseo_notices": [],
+    "uagb_featured_image_src": {
+      "full": false,
+      "thumbnail": false,
+      "medium": false,
+      "medium_large": false,
+      "large": false,
+      "1536x1536": false,
+      "2048x2048": false
+    },
+    "uagb_author_info": {
+      "display_name": "electrificationcollaboration_vuktwz",
+      "author_link": "https://www.electrificationcollaboration.com/author/electrificationcollaboration_vuktwz/"
+    },
+    "uagb_comment_info": 0,
+    "uagb_excerpt": "Contact us by email at ecteam-ask@googlegroups.com We would love to help you electrify everything! Image from City of Palo Alto (&nbsp;https://www.cityofpaloalto.org/Departments/Utilities/Sustainability/Electrification)",
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages/1328",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/comments?post=1328"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 11,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages/1328/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 2665,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages/1328/revisions/2665"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/media?parent=1328"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1326,
+    "date": "2024-11-12T18:28:15",
+    "date_gmt": "2024-11-12T18:28:15",
+    "guid": {
+      "rendered": "https://www.electrificationcollaboration.com/services/"
+    },
+    "modified": "2025-08-29T05:26:19",
+    "modified_gmt": "2025-08-29T05:26:19",
+    "slug": "services",
+    "status": "publish",
+    "type": "page",
+    "link": "https://www.electrificationcollaboration.com/services/",
+    "title": {
+      "rendered": "Resources"
+    },
+    "content": {
+      "rendered": "\n<div class=\"wp-block-uagb-container uagb-block-ae0bc409 alignfull uagb-is-root-container\"><div class=\"uagb-container-inner-blocks-wrap\">\n<div class=\"wp-block-uagb-advanced-heading uagb-block-8a1eebc0\"><h1 class=\"uagb-heading-text\">resources</h1></div>\n</div></div>\n\n\n\n<div class=\"wp-block-uagb-advanced-heading uagb-block-f31419fe\"><h2 class=\"uagb-heading-text\">Your Attractive Heading</h2></div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-a83fbacf alignfull uagb-is-root-container\">\n<div class=\"wp-block-uagb-container uagb-block-e2a85241\">\n<div class=\"wp-block-uagb-advanced-heading uagb-block-be86ebf3\"><h2 class=\"uagb-heading-text\">Homeowner Information Brochure</h2><p class=\"uagb-desc-text\">Downloadable .pdf version: https://drive.google.com/file/d/1f8wD-trt1iRoC-zK16wC6UujmvtqDYSa/view?usp=drive_link</p></div>\n</div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-e1f09fff\">\n<div class=\"wp-block-uagb-image aligncenter uagb-block-73a99551 wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-center\"><figure class=\"wp-block-uagb-image__figure\"><a class=\"\" href=\"https://drive.google.com/file/d/1LRhUlJ39kM0jW3WwzXKSl0_9c7KMS69i/view?usp=drive_link\" target=\"_blank\" rel=\"noreferrer noopener\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Tri-fold-v6-Sectioned-Fa-1024x791.jpg ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Tri-fold-v6-Sectioned-Fa.jpg 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Tri-fold-v6-Sectioned-Fa.jpg 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Tri-fold-v6-Sectioned-Fa-1024x791.jpg\" alt=\"\" class=\"uag-image-2681\" width=\"1024\" height=\"791\" title=\"EC Tri-fold v6 Sectioned Fa\" loading=\"lazy\" role=\"img\"/></a></figure></div>\n</div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-fa0dce2e\">\n<div class=\"wp-block-uagb-image aligncenter uagb-block-ae2691dd wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-center\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Tri-fold-v6-Sectioned-Ba-1024x791.jpg ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Tri-fold-v6-Sectioned-Ba.jpg 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Tri-fold-v6-Sectioned-Ba.jpg 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Tri-fold-v6-Sectioned-Ba-1024x791.jpg\" alt=\"\" class=\"uag-image-2680\" width=\"1024\" height=\"791\" title=\"EC Tri-fold v6 Sectioned Ba\" loading=\"lazy\" role=\"img\"/></figure></div>\n</div>\n\n\n\n<h2 class=\"wp-block-heading\"></h2>\n</div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-eafea3dd alignfull uagb-is-root-container\">\n<div class=\"wp-block-uagb-container uagb-block-f1ba9115\">\n<div class=\"wp-block-uagb-advanced-heading uagb-block-073d6056\"><h2 class=\"uagb-heading-text\">Renter Information Brochure</h2><p class=\"uagb-desc-text\">Downloadable .pdf version: https://drive.google.com/file/d/1BTKiZpezF1An8gCWhitmCHSxxyGzdh_E/view?usp=drive_link</p></div>\n</div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-907ae311\">\n<div class=\"wp-block-uagb-image uagb-block-df2588af wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-none\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Renters-Electrification-Tri-fold-Sectioned-F1-1024x791.jpg ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Renters-Electrification-Tri-fold-Sectioned-F1.jpg 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Renters-Electrification-Tri-fold-Sectioned-F1.jpg 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Renters-Electrification-Tri-fold-Sectioned-F1-1024x791.jpg\" alt=\"\" class=\"uag-image-2679\" width=\"1024\" height=\"791\" title=\"EC Renters Electrification Tri-fold Sectioned F(1)\" loading=\"lazy\" role=\"img\"/></figure></div>\n</div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-c25a334d\">\n<div class=\"wp-block-uagb-image uagb-block-c7070afe wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-none\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Renters-Electrification-Tri-fold-Sectioned-B1-1024x791.jpg ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Renters-Electrification-Tri-fold-Sectioned-B1.jpg 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Renters-Electrification-Tri-fold-Sectioned-B1.jpg 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/08/EC-Renters-Electrification-Tri-fold-Sectioned-B1-1024x791.jpg\" alt=\"\" class=\"uag-image-2678\" width=\"1024\" height=\"791\" title=\"EC Renters Electrification Tri-fold Sectioned B(1)\" loading=\"lazy\" role=\"img\"/></figure></div>\n</div>\n</div>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>resources Your Attractive Heading Homeowner Information Brochure Downloadable .pdf version: https://drive.google.com/file/d/1f8wD-trt1iRoC-zK16wC6UujmvtqDYSa/view?usp=drive_link Renter Information Brochure Downloadable .pdf version: https://drive.google.com/file/d/1BTKiZpezF1An8gCWhitmCHSxxyGzdh_E/view?usp=drive_link</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 30,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "om_disable_all_campaigns": false,
+      "_uag_custom_page_level_css": "",
+      "_monsterinsights_skip_tracking": false,
+      "site-sidebar-layout": "no-sidebar",
+      "site-content-layout": "page-builder",
+      "ast-site-content-layout": "full-width-container",
+      "site-content-style": "unboxed",
+      "site-sidebar-style": "unboxed",
+      "ast-global-header-display": "",
+      "ast-banner-title-visibility": "",
+      "ast-main-header-display": "",
+      "ast-hfb-above-header-display": "",
+      "ast-hfb-below-header-display": "",
+      "ast-hfb-mobile-header-display": "",
+      "site-post-title": "disabled",
+      "ast-breadcrumbs-content": "",
+      "ast-featured-img": "disabled",
+      "footer-sml-layout": "",
+      "theme-transparent-header-meta": "enabled",
+      "adv-header-id-meta": "",
+      "stick-header-meta": "",
+      "header-above-stick-meta": "",
+      "header-main-stick-meta": "",
+      "header-below-stick-meta": "",
+      "astra-migrate-meta-layouts": "set",
+      "ast-page-background-enabled": "default",
+      "ast-page-background-meta": {
+        "desktop": {
+          "background-color": "var(--ast-global-color-4)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "tablet": {
+          "background-color": "",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "mobile": {
+          "background-color": "",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        }
+      },
+      "ast-content-background-meta": {
+        "desktop": {
+          "background-color": "var(--ast-global-color-5)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "tablet": {
+          "background-color": "var(--ast-global-color-5)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "mobile": {
+          "background-color": "var(--ast-global-color-5)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        }
+      },
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-1326",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "aioseo_notices": [],
+    "uagb_featured_image_src": {
+      "full": false,
+      "thumbnail": false,
+      "medium": false,
+      "medium_large": false,
+      "large": false,
+      "1536x1536": false,
+      "2048x2048": false
+    },
+    "uagb_author_info": {
+      "display_name": "electrificationcollaboration_vuktwz",
+      "author_link": "https://www.electrificationcollaboration.com/author/electrificationcollaboration_vuktwz/"
+    },
+    "uagb_comment_info": 0,
+    "uagb_excerpt": "resources Your Attractive Heading Homeowner Information Brochure Downloadable .pdf version: https://drive.google.com/file/d/1f8wD-trt1iRoC-zK16wC6UujmvtqDYSa/view?usp=drive_link Renter Information Brochure Downloadable .pdf version: https://drive.google.com/file/d/1BTKiZpezF1An8gCWhitmCHSxxyGzdh_E/view?usp=drive_link",
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages/1326",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/comments?post=1326"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 10,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages/1326/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 2687,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages/1326/revisions/2687"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/media?parent=1326"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1324,
+    "date": "2024-11-12T18:28:15",
+    "date_gmt": "2024-11-12T18:28:15",
+    "guid": {
+      "rendered": "https://www.electrificationcollaboration.com/about/"
+    },
+    "modified": "2026-04-12T06:38:35",
+    "modified_gmt": "2026-04-12T06:38:35",
+    "slug": "about",
+    "status": "publish",
+    "type": "page",
+    "link": "https://www.electrificationcollaboration.com/about/",
+    "title": {
+      "rendered": "About"
+    },
+    "content": {
+      "rendered": "\n<div class=\"wp-block-uagb-container uagb-block-3ad17e27 alignfull uagb-is-root-container\"><div class=\"uagb-container-inner-blocks-wrap\">\n<div class=\"wp-block-uagb-advanced-heading uagb-block-8a1eebc0\"><h1 class=\"uagb-heading-text\">about us</h1></div>\n</div></div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-f8ec2bd3 alignfull uagb-is-root-container\"><div class=\"uagb-container-inner-blocks-wrap\">\n<div class=\"wp-block-uagb-advanced-heading uagb-block-e874992d\"><h4 class=\"uagb-heading-text\">We’re a small team of volunteers located in Silicon Valley, California who believe in electrification and are working to help it happen in our community</h4></div>\n</div></div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-7133553b alignfull uagb-is-root-container\"><div class=\"uagb-container-inner-blocks-wrap\">\n<div class=\"wp-block-uagb-container uagb-block-a7c6d6fe\">\n<div class=\"wp-block-uagb-image uagb-block-6a7c210a wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-none\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/angelo-head-shot-350-x-350-1-300x300.jpg ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/angelo-head-shot-350-x-350-1.jpg 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/angelo-head-shot-350-x-350-1.jpg 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/angelo-head-shot-350-x-350-1-300x300.jpg\" alt=\"\" class=\"uag-image-2579\" width=\"300\" height=\"300\" title=\"angelo head shot 350 x 350\" loading=\"lazy\" role=\"img\"/><figcaption class=\"uagb-image-caption\">Angelo</figcaption></figure></div>\n</div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-214328e9\">\n<div class=\"wp-block-uagb-image aligncenter uagb-block-429a0bca wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-center\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/anne-headshot-350-x-350-300x300.jpg ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/anne-headshot-350-x-350.jpg 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/anne-headshot-350-x-350.jpg 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/anne-headshot-350-x-350-300x300.jpg\" alt=\"\" class=\"uag-image-2584\" width=\"300\" height=\"300\" title=\"anne headshot 350 x 350\" loading=\"lazy\" role=\"img\"/><figcaption class=\"uagb-image-caption\">Anne</figcaption></figure></div>\n</div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-7acdaf39\">\n<div class=\"wp-block-uagb-image uagb-block-a7025cf1 wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-none\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/headshot-bob-mayo-350-x-350-1-300x300.jpg ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/headshot-bob-mayo-350-x-350-1.jpg 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/headshot-bob-mayo-350-x-350-1.jpg 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/headshot-bob-mayo-350-x-350-1-300x300.jpg\" alt=\"\" class=\"uag-image-2578\" width=\"250\" height=\"250\" title=\"headshot bob mayo 350 x 350\" loading=\"lazy\" role=\"img\"/><figcaption class=\"uagb-image-caption\">Bob</figcaption></figure></div>\n</div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-054f516b\">\n<div class=\"wp-block-uagb-image uagb-block-334ce92b wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-none\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/headshot-dave-cain-350-x-350-1.jpg ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/headshot-dave-cain-350-x-350-1.jpg 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/headshot-dave-cain-350-x-350-1.jpg 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/headshot-dave-cain-350-x-350-1.jpg\" alt=\"\" class=\"uag-image-2577\" width=\"250\" height=\"250\" title=\"\" loading=\"lazy\" role=\"presentation\"/><figcaption class=\"uagb-image-caption\">Dave</figcaption></figure></div>\n</div>\n</div></div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-c957f819 alignfull uagb-is-root-container\"><div class=\"uagb-container-inner-blocks-wrap\">\n<div class=\"wp-block-uagb-container uagb-block-2251e5f9\">\n<div class=\"wp-block-uagb-image uagb-block-0f2008be wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-none\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/headshot-radhika-dutt-350-x-350-1.jpg ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/headshot-radhika-dutt-350-x-350-1.jpg 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/headshot-radhika-dutt-350-x-350-1.jpg 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/06/headshot-radhika-dutt-350-x-350-1.jpg\" alt=\"\" class=\"uag-image-2581\" width=\"444\" height=\"457\" title=\"headshot radhika dutt 350 x 350\" loading=\"lazy\" role=\"img\"/><figcaption class=\"uagb-image-caption\">Radhika</figcaption></figure></div>\n</div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-52b2fb45\">\n<div class=\"wp-block-uagb-image uagb-block-b1be1b0c wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-none\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2026/04/Bill_Rassieur_headshot.png ,https://www.electrificationcollaboration.com/wp-content/uploads/2026/04/Bill_Rassieur_headshot.png 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2026/04/Bill_Rassieur_headshot.png 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2026/04/Bill_Rassieur_headshot.png\" alt=\"\" class=\"uag-image-2694\" width=\"350\" height=\"350\" title=\"Bill_Rassieur_headshot\" loading=\"lazy\" role=\"img\"/><figcaption class=\"uagb-image-caption\">Bill</figcaption></figure></div>\n</div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-e86df4e7\"></div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-a80b3f6a\"></div>\n</div></div>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>about us We’re a small team of volunteers located in Silicon Valley, California who believe in electrification and are working to help it happen in our community</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 20,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "om_disable_all_campaigns": false,
+      "_uag_custom_page_level_css": "",
+      "_monsterinsights_skip_tracking": false,
+      "site-sidebar-layout": "no-sidebar",
+      "site-content-layout": "page-builder",
+      "ast-site-content-layout": "full-width-container",
+      "site-content-style": "unboxed",
+      "site-sidebar-style": "default",
+      "ast-global-header-display": "",
+      "ast-banner-title-visibility": "",
+      "ast-main-header-display": "",
+      "ast-hfb-above-header-display": "",
+      "ast-hfb-below-header-display": "",
+      "ast-hfb-mobile-header-display": "",
+      "site-post-title": "disabled",
+      "ast-breadcrumbs-content": "",
+      "ast-featured-img": "disabled",
+      "footer-sml-layout": "",
+      "theme-transparent-header-meta": "enabled",
+      "adv-header-id-meta": "",
+      "stick-header-meta": "",
+      "header-above-stick-meta": "",
+      "header-main-stick-meta": "",
+      "header-below-stick-meta": "",
+      "astra-migrate-meta-layouts": "set",
+      "ast-page-background-enabled": "default",
+      "ast-page-background-meta": {
+        "desktop": {
+          "background-color": "var(--ast-global-color-4)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "tablet": {
+          "background-color": "",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "mobile": {
+          "background-color": "",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        }
+      },
+      "ast-content-background-meta": {
+        "desktop": {
+          "background-color": "var(--ast-global-color-5)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "tablet": {
+          "background-color": "var(--ast-global-color-5)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "mobile": {
+          "background-color": "var(--ast-global-color-5)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        }
+      },
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-1324",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "aioseo_notices": [],
+    "uagb_featured_image_src": {
+      "full": false,
+      "thumbnail": false,
+      "medium": false,
+      "medium_large": false,
+      "large": false,
+      "1536x1536": false,
+      "2048x2048": false
+    },
+    "uagb_author_info": {
+      "display_name": "electrificationcollaboration_vuktwz",
+      "author_link": "https://www.electrificationcollaboration.com/author/electrificationcollaboration_vuktwz/"
+    },
+    "uagb_comment_info": 0,
+    "uagb_excerpt": "about us We’re a small team of volunteers located in Silicon Valley, California who believe in electrification and are working to help it happen in our community",
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages/1324",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/comments?post=1324"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 10,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages/1324/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 2695,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages/1324/revisions/2695"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/media?parent=1324"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1322,
+    "date": "2024-11-12T18:28:14",
+    "date_gmt": "2024-11-12T18:28:14",
+    "guid": {
+      "rendered": "https://www.electrificationcollaboration.com/home/"
+    },
+    "modified": "2026-10-22T00:50:02",
+    "modified_gmt": "2026-10-22T00:50:02",
+    "slug": "home",
+    "status": "publish",
+    "type": "page",
+    "link": "https://www.electrificationcollaboration.com/",
+    "title": {
+      "rendered": "Home"
+    },
+    "content": {
+      "rendered": "\n<div class=\"wp-block-uagb-container uagb-block-494c42c4 alignfull uagb-is-root-container\"><div class=\"uagb-container-inner-blocks-wrap\">\n<div class=\"uagb-block-cd2517a4 uagb-infobox__content-wrap  uagb-infobox-icon-above-title uagb-infobox-image-valign-top  wp-block-uagb-info-box--has-margin\"><div class=\"uagb-infobox-margin-wrapper\"><div class=\"uagb-ifb-content\"><div class=\"uagb-ifb-title-wrap\"><h1 class=\"uagb-ifb-title\"><br><br>electrify your life!</h1></div><p class=\"uagb-ifb-desc\"><br><br><br>swap out your gas appliances for electric ones</p></div></div></div>\n</div></div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-fb32e4bf alignfull uagb-is-root-container\"><div class=\"uagb-container-inner-blocks-wrap\">\n<div class=\"uagb-block-54aaf525 uagb-infobox__content-wrap  uagb-infobox-icon-above-title uagb-infobox-image-valign-top \"><div class=\"uagb-ifb-content\"><div class=\"uagb-ifb-image-content\"><img decoding=\"async\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2024/12/EC-Logo.png\" alt=\"\" width=\"171\" height=\"152\" loading=\"lazy\"/></div><div class=\"uagb-ifb-title-wrap\"><h4 class=\"uagb-ifb-title\">Electrification Collaboration is a group of local citizens in Silicon Valley, CA who have joined together to encourage and assist others in undertaking electrification upgrades to make their homes clean, green, and emission-free</h4></div></div></div>\n</div></div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-5fcee4f8 alignfull uagb-is-root-container\"><div class=\"uagb-container-inner-blocks-wrap\">\n<div class=\"wp-block-uagb-advanced-heading uagb-block-2b5f3149\"><h2 class=\"uagb-heading-text\">Why electrify? </h2></div>\n\n\n\n<div class=\"wp-block-uagb-advanced-heading uagb-block-fcb30c9b\"><h2 class=\"uagb-heading-text\">Electric appliances are cleaner, safer, and greener</h2></div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-4a8e1942\">\n<div class=\"wp-block-uagb-container uagb-block-c988f562\">\n<div class=\"wp-block-uagb-image alignleft uagb-block-a35d235b wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-left\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/heat-pump-water-heater.webp ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/heat-pump-water-heater.webp 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/heat-pump-water-heater.webp 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/heat-pump-water-heater.webp\" alt=\"\" class=\"uag-image-2395\" width=\"373\" height=\"464\" title=\"heat-pump-water-heater\" loading=\"lazy\" role=\"img\"/></figure></div>\n\n\n\n<div class=\"wp-block-uagb-advanced-heading uagb-block-b07219d5\"><h3 class=\"uagb-heading-text\">heat pump water heater</h3><p class=\"uagb-desc-text\">300% more efficient than burning gas, electric heat pump water heaters create hot water using reverse refrigeration</p></div>\n</div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-0ad6ff4e\">\n<div class=\"wp-block-uagb-image alignleft uagb-block-930d8e85 wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-left\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/heat-pump-HVAC.jpg ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/heat-pump-HVAC.jpg 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/heat-pump-HVAC.jpg 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/heat-pump-HVAC.jpg\" alt=\"\" class=\"uag-image-2398\" width=\"373\" height=\"464\" title=\"heat pump HVAC\" loading=\"lazy\" role=\"img\"/></figure></div>\n\n\n\n<div class=\"wp-block-uagb-advanced-heading uagb-block-3974de5a\"><h3 class=\"uagb-heading-text\">heat pump HVAC system</h3><p class=\"uagb-desc-text\">heat your home and cool it with one electric unit that can produce either hot or cold air as needed</p></div>\n</div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-48a31e6a\">\n<div class=\"wp-block-uagb-image alignleft uagb-block-2675d6b0 wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-left\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/induction-cooktop.jpg ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/induction-cooktop.jpg 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/induction-cooktop.jpg 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/induction-cooktop.jpg\" alt=\"\" class=\"uag-image-2403\" width=\"373\" height=\"464\" title=\"induction cooktop\" loading=\"lazy\" role=\"img\"/></figure></div>\n\n\n\n<div class=\"wp-block-uagb-advanced-heading uagb-block-8f982c10\"><h3 class=\"uagb-heading-text\">induction cooktop</h3><p class=\"uagb-desc-text\">more powerful and precise than electric coil cooktops, electric induction cooktops heat food using magnetic induction</p></div>\n</div>\n</div>\n</div></div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-73fccc69 alignfull uagb-is-root-container\"><div class=\"uagb-container-inner-blocks-wrap\">\n<div class=\"wp-block-uagb-container uagb-block-d0cc8d2e\">\n<div class=\"wp-block-uagb-container uagb-block-b52c0d9d\">\n<div class=\"wp-block-uagb-image alignleft uagb-block-98317637 wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-left\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/electric-car.jpg ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/electric-car.jpg 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/electric-car.jpg 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/electric-car.jpg\" alt=\"\" class=\"uag-image-2408\" width=\"373\" height=\"464\" title=\"electric car\" loading=\"lazy\" role=\"img\"/></figure></div>\n\n\n\n<div class=\"wp-block-uagb-advanced-heading uagb-block-f2ce4acb\"><h3 class=\"uagb-heading-text\">electric car</h3><p class=\"uagb-desc-text\">Quieter and less expensive to maintain than a gas-powered vehicle</p></div>\n</div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-ec6003b5\">\n<div class=\"wp-block-uagb-image alignleft uagb-block-bef8426a wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-left\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/heat-pump-dryer.jpg ,https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/heat-pump-dryer.jpg 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/heat-pump-dryer.jpg 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2025/01/heat-pump-dryer.jpg\" alt=\"\" class=\"uag-image-2411\" width=\"373\" height=\"464\" title=\"heat pump dryer\" loading=\"lazy\" role=\"img\"/></figure></div>\n\n\n\n<div class=\"wp-block-uagb-advanced-heading uagb-block-5423c1c1\"><h3 class=\"uagb-heading-text\">heat pump clothes dryer</h3><p class=\"uagb-desc-text\">Efficient, combustion-free clothes drying</p></div>\n</div>\n</div>\n</div></div>\n\n\n\n<div class=\"wp-block-uagb-advanced-heading uagb-block-df551391\"><h2 class=\"uagb-heading-text\">Contact us by email at ecteam-ask@googlegroups.com</h2></div>\n\n\n\n<div class=\"wp-block-uagb-advanced-heading uagb-block-12b53a02\"><h3 class=\"uagb-heading-text\">We&#8217;re here to answer your questions and assist you with your electrification journey</h3></div>\n\n\n\n<div class=\"wp-block-uagb-advanced-heading uagb-block-0f59dabe\"><div class=\"uagb-separator\"></div><h3 class=\"uagb-heading-text\">Electrify Your Life! lightning image designed by <a href=\"http://www.freepik.com\" target=\"_blank\" rel=\"noopener\" title=\"\">Freepik</a></h3></div>\n\n\n\n<div class=\"wp-block-uagb-container uagb-block-6524f244 alignfull uagb-is-root-container\"><div class=\"uagb-container-inner-blocks-wrap\">\n<div class=\"wp-block-uagb-image uagb-block-7b833c7a wp-block-uagb-image--layout-default wp-block-uagb-image--effect-static wp-block-uagb-image--align-none\"><figure class=\"wp-block-uagb-image__figure\"><img decoding=\"async\" srcset=\"https://www.electrificationcollaboration.com/wp-content/uploads/2026/10/cce-logo-horiz-color-2-1024x124.png ,https://www.electrificationcollaboration.com/wp-content/uploads/2026/10/cce-logo-horiz-color-2.png 780w, https://www.electrificationcollaboration.com/wp-content/uploads/2026/10/cce-logo-horiz-color-2.png 360w\" sizes=\"auto, (max-width: 480px) 150px\" src=\"https://www.electrificationcollaboration.com/wp-content/uploads/2026/10/cce-logo-horiz-color-2-1024x124.png\" alt=\"\" class=\"uag-image-2700\" width=\"393\" height=\"45\" title=\"cce-logo-horiz-color\" loading=\"lazy\" role=\"img\"/></figure></div>\n</div></div>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>Why electrify? Electric appliances are cleaner, safer, and greener heat pump water heater 300% more efficient than burning gas, electric heat pump water heaters create hot water using reverse refrigeration heat pump HVAC system heat your home and cool it with one electric unit that can produce either hot or cold air as needed induction [&hellip;]</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 1,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "om_disable_all_campaigns": false,
+      "_uag_custom_page_level_css": "",
+      "_monsterinsights_skip_tracking": false,
+      "site-sidebar-layout": "no-sidebar",
+      "site-content-layout": "page-builder",
+      "ast-site-content-layout": "full-width-container",
+      "site-content-style": "unboxed",
+      "site-sidebar-style": "unboxed",
+      "ast-global-header-display": "",
+      "ast-banner-title-visibility": "",
+      "ast-main-header-display": "",
+      "ast-hfb-above-header-display": "",
+      "ast-hfb-below-header-display": "",
+      "ast-hfb-mobile-header-display": "",
+      "site-post-title": "disabled",
+      "ast-breadcrumbs-content": "",
+      "ast-featured-img": "disabled",
+      "footer-sml-layout": "",
+      "theme-transparent-header-meta": "enabled",
+      "adv-header-id-meta": "",
+      "stick-header-meta": "",
+      "header-above-stick-meta": "",
+      "header-main-stick-meta": "",
+      "header-below-stick-meta": "",
+      "astra-migrate-meta-layouts": "set",
+      "ast-page-background-enabled": "default",
+      "ast-page-background-meta": {
+        "desktop": {
+          "background-color": "var(--ast-global-color-4)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "tablet": {
+          "background-color": "",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "mobile": {
+          "background-color": "",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        }
+      },
+      "ast-content-background-meta": {
+        "desktop": {
+          "background-color": "var(--ast-global-color-5)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "tablet": {
+          "background-color": "var(--ast-global-color-5)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        },
+        "mobile": {
+          "background-color": "var(--ast-global-color-5)",
+          "background-image": "",
+          "background-repeat": "repeat",
+          "background-position": "center center",
+          "background-size": "auto",
+          "background-attachment": "scroll",
+          "background-type": "",
+          "background-media": "",
+          "overlay-type": "",
+          "overlay-color": "",
+          "overlay-opacity": "",
+          "overlay-gradient": ""
+        }
+      },
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-1322",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "aioseo_notices": [],
+    "uagb_featured_image_src": {
+      "full": false,
+      "thumbnail": false,
+      "medium": false,
+      "medium_large": false,
+      "large": false,
+      "1536x1536": false,
+      "2048x2048": false
+    },
+    "uagb_author_info": {
+      "display_name": "electrificationcollaboration_vuktwz",
+      "author_link": "https://www.electrificationcollaboration.com/author/electrificationcollaboration_vuktwz/"
+    },
+    "uagb_comment_info": 0,
+    "uagb_excerpt": "Why electrify? Electric appliances are cleaner, safer, and greener heat pump water heater 300% more efficient than burning gas, electric heat pump water heaters create hot water using reverse refrigeration heat pump HVAC system heat your home and cool it with one electric unit that can produce either hot or cold air as needed induction&hellip;",
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages/1322",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/comments?post=1322"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 9,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages/1322/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 2709,
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/pages/1322/revisions/2709"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://www.electrificationcollaboration.com/wp-json/wp/v2/media?parent=1322"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]
