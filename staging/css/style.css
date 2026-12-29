@@ -317,7 +317,7 @@ a:hover, a:focus { color: var(--tan); }
 .site-footer nav a:hover { color: var(--gold); }
 .site-footer nav a[aria-current] { color: var(--blue); }
 .site-footer img { margin: 0 auto; }
-/* staging only: the "Bob's version" note sits below the logo without moving anything */
+/* the "Bob's version" note sits below the logo without moving anything */
 .footer-logo { position: relative; }
 .footer-logo small {
   position: absolute;
