@@ -25,6 +25,7 @@ The page count comes from following every link, the sitemap, and WordPress's own
 | `css/` | Every stylesheet, clearly named. `inline-*.css` holds the styles embedded in each page, which include most of the theme settings. |
 | `screenshots/laptop/` | 18 screenshots, 1280 x 800 window, numbered top to bottom |
 | `screenshots/phone/` | 23 screenshots, 390 x 844 window with a mobile browser identity, including the open menu |
+| `screenshots/tablet/` | 4 full-page screenshots, 768 px wide, taken from the offline copy |
 | `wordpress-data/` | Page, post and media records from WordPress's public API (Application Programming Interface), sitemaps, feeds, `robots.txt` |
 | `files.csv` | Every downloaded file with its size, original address, and whether a live page uses it |
 
@@ -111,6 +112,41 @@ Use these values rather than sampling the screenshots, which carry the Mac displ
 5. **The Citizens' Climate Education logo** is slightly too wide for a phone and touches both edges.
 6. **The WordPress sample post** is public, listed in the sitemap, and shows the site's WordPress username.
 7. **Resources lives at `/services/`.** Keep or redirect that address if the site moves.
+
+## Details found while rebuilding
+
+Measured from the offline copy while building `staging/`, on 2026-12-29.
+
+### Tablet and in-between sizes
+
+The site changes at five widths, not only laptop and phone:
+
+| Width | What changes |
+|---|---|
+| 976 px and below | Hero title 98 px, page titles 70 px, more space above sections, appliance photos keep a 373:464 shape instead of a fixed 464 px height |
+| 921 px and below | Red menu button, body text 14.592 px, default headings 38 px (h2) and 21 px (h3), footer stacked |
+| 767 px and below | One column, hero title 72 px, page titles 54 px, mission text 24 px |
+| 544 px and below | Header flush with the top, logo 50 px wide (60 px above this), default headings 34 px (h2) and 24 px (h3), footer menu becomes vertical |
+
+Page heights at 768 px: Home 3421, About 1362, Resources 3522, Contact 1278.
+The Resources title band is 458 px tall at 768 px; the one on About is 330 px.
+
+### Fonts
+
+- The slanted brochure lines on Resources are **not** real Raleway Italic. That page never loads the italic font, so the browser slants the regular one. The real italic is about 4% narrower.
+
+### Behavior
+
+- **Back-to-top button:** blue circle, 44 px, 30 px from the bottom right corner. It appears after scrolling 300 px and scrolls smoothly to the top.
+- **Phone menu:** white rows 44.8 px tall with `#dddddd` lines between them, black text, current page in red `#c72727`. The three-line icon becomes an X.
+- **Link hover color:** tan `#dcc1a7`.
+- **Current page in the footer menu:** blue `#34639f` on navy, which is hard to read.
+
+### Small quirks
+
+- The short line above the Freepik credit is `#0170b9`, a theme default that is not one of the site colors.
+- Radhika's photo is stretched about 3% taller than it should be.
+- On phones, the Citizens' Climate Education logo makes the page 2 px wider than the screen, so it can scroll sideways slightly.
 
 ## What this archive does not include
 

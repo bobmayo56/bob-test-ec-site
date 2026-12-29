@@ -1,0 +1,353 @@
+/* Electrification Collaboration
+   One stylesheet for all pages. Paths here are relative to this css/ folder.
+
+   Screen sizes, same as the original site:
+     over 976px   laptop
+     768 to 976px tablet
+     767px, down  phone (one column)
+   The menu button and smaller body text start at 921px, and the smallest
+   heading sizes at 544px. */
+
+/* ---------- Fonts ---------- */
+
+@font-face {
+  font-family: Poppins;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/poppins-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Raleway;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/raleway-variable.woff2") format("woff2");
+}
+
+/* ---------- Colors and sizes ---------- */
+
+:root {
+  --red: #c72727;
+  --tan: #dcc1a7;
+  --gold: #d59343;
+  --navy: #292a40;
+  --blue: #34639f;
+  --yellow: #f7ec00;
+  --light-gray: #f6f7f8;
+
+  --text: 16px;
+  --h2: 40px;
+  --h3: 20px;
+}
+@media (max-width: 921px) {
+  :root { --text: 14.592px; --h2: 38px; --h3: 21px; }
+}
+@media (max-width: 544px) {
+  :root { --h2: 34px; --h3: 24px; }
+}
+
+/* ---------- Basics ---------- */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--navy);
+  font: 400 var(--text)/1.7 Poppins, sans-serif;
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4, p, figure, ul { margin: 0; padding: 0; }
+h1, h2, h3, h4 { font-family: Raleway, sans-serif; font-weight: 400; line-height: 1.3; }
+h2 { font-size: var(--h2); letter-spacing: -2px; }
+h3 { font-size: var(--h3); font-weight: 600; }
+ul { list-style: none; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--gold); text-decoration: none; }
+a:hover, a:focus { color: var(--tan); }
+
+.skip-link { position: absolute; left: -9999px; }
+.skip-link:focus { left: 6px; top: 6px; z-index: 10; padding: 12px 20px; background: #fff; color: var(--blue); }
+
+/* ---------- Header and menu ---------- */
+
+.site-header {
+  position: absolute;
+  z-index: 5;
+  top: 10px;
+  left: 0;
+  right: 0;
+  background: var(--light-gray);
+}
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  padding: 0 35px;
+}
+.header-bar .logo { width: 160px; }
+.site-header nav ul { display: flex; }
+.site-header nav a { display: block; padding: 0 16px; line-height: 70px; color: var(--blue); }
+.site-header nav a[aria-current] { color: var(--gold); }
+.menu-button { display: none; }
+
+@media (max-width: 921px) {
+  .header-bar { padding-top: 5px; }
+  .header-bar .logo { width: 60px; }
+
+  .menu-button {
+    display: block;
+    width: 43.9px;
+    height: 43.9px;
+    padding: 10.95px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--red);
+    cursor: pointer;
+  }
+  .menu-button svg { display: block; width: 22px; height: 22px; fill: #fff; }
+  .menu-button .icon-close,
+  .menu-button[aria-expanded="true"] .icon-open { display: none; }
+  .menu-button[aria-expanded="true"] .icon-close { display: block; }
+
+  .site-header nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #fff; }
+  .site-header nav.open { display: block; }
+  .site-header nav ul { display: block; }
+  .site-header nav a { padding: 0 20px; border-bottom: 1px solid #ddd; line-height: 3; color: #000; }
+  .site-header nav a[aria-current] { color: var(--red); }
+}
+@media (max-width: 544px) {
+  .site-header { top: 0; }
+  .header-bar { padding-left: 20px; padding-right: 20px; }
+  .header-bar .logo { width: 50px; }
+}
+
+/* ---------- Home: lightning hero ---------- */
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 655px;
+  background:
+    linear-gradient(rgba(75, 79, 88, .2), rgba(75, 79, 88, .2)),
+    url("../images/hero-lightning.jpg") 61% 43% / cover no-repeat;
+  color: var(--yellow);
+  text-align: center;
+}
+.hero-text { width: 100%; max-width: 1140px; }
+.hero h1 {
+  margin-top: -50px;
+  padding-top: 2.8em;
+  font: 400 117px/1.4 Poppins, sans-serif;
+  letter-spacing: -3px;
+}
+.hero p { margin: 0 37% 2.5%; padding-top: 72px; font: 400 20px/24px Raleway, sans-serif; }
+
+@media (max-width: 976px) {
+  .hero { min-height: 480px; padding: 70px 0 10px; }
+  .hero-text { max-width: 1024px; }
+  .hero h1 { margin-top: -30px; font-size: 98px; }
+  .hero p { margin: 0 30% 3%; }
+}
+@media (max-width: 767px) {
+  .hero { min-height: 414px; padding: 0 0 50px; }
+  .hero h1 { margin-top: 0; font-size: 72px; }
+  .hero p { margin: 0 50px 20px; }
+}
+
+/* ---------- Home: logo and mission ---------- */
+
+.mission { padding: 30px 0; text-align: center; }
+.mission-text { max-width: 640px; margin: 0 auto; padding-bottom: 13px; }
+.mission img { width: 171px; margin: 0 auto; padding: 6px 0 8px; box-sizing: content-box; }
+.mission h2 { margin: 40px; font-size: 35px; line-height: 43px; color: var(--blue); }
+
+@media (max-width: 976px) {
+  .mission { padding: 80px 20px 50px; }
+  .mission-text { max-width: 1024px; }
+}
+@media (max-width: 767px) {
+  .mission { padding-top: 50px; }
+  .mission h2 { margin-bottom: 20px; font-size: 24px; }
+}
+
+/* ---------- Home: why electrify ---------- */
+
+.why { max-width: 1220px; margin: 0 auto; padding: 40px; text-align: center; }
+.why-title { padding: 50px 30px; background: var(--blue); color: #fff; font-size: 67px; font-weight: 500; }
+.why-subtitle { padding: 20px 0; font-weight: 300; }
+
+.cards { display: flex; justify-content: center; align-items: center; padding: 10px; }
+.cards + .cards { margin-top: 50px; }
+.card { width: 33%; padding: 15px; }
+.card img { width: 373px; height: 464px; margin-bottom: 20px; object-fit: cover; }
+.card h3 { margin-bottom: 10px; }
+
+@media (max-width: 976px) {
+  .why { max-width: 1064px; padding: 80px 20px 50px; }
+  .why-title { padding: 0; }
+  .cards + .cards { margin-top: 130px; }
+  .card img { height: auto; aspect-ratio: 373 / 464; }
+}
+@media (max-width: 767px) {
+  .why { padding-top: 50px; }
+  .cards { flex-direction: column; gap: 70px; padding: 0; }
+  .cards + .cards { margin-top: 100px; }
+  .card { width: 100%; padding: 0; }
+}
+
+/* ---------- Home: contact lines and credits ---------- */
+
+.home-contact { max-width: 1220px; margin: 0 auto; text-align: center; }
+.home-contact h2 { padding: 20px; color: var(--gold); font-weight: 500; }
+.home-contact h3 { padding: 10px; color: var(--blue); font-size: 31px; }
+.home-contact .credit { padding: 0 10px 25px; color: #000; font-size: var(--h3); }
+.home-contact .credit::before {
+  content: "";
+  display: block;
+  width: 12%;
+  height: calc(var(--text) * 1.7);
+  margin: 12px auto -2px;
+  border-top: 2px solid #0170b9;
+}
+.home-contact .partner { width: 393px; aspect-ratio: 393 / 45; margin: 2px auto; }
+
+@media (max-width: 921px) {
+  .home-contact .credit::before { margin-top: 10px; margin-bottom: 0; }
+}
+
+/* ---------- Blue title band (About, Resources) ---------- */
+
+.title-band { padding: 130px 20px 30px; background: var(--blue); color: #fff; text-align: center; }
+.title-band h1 { font-size: 76px; line-height: 1.4; letter-spacing: -3px; }
+
+@media (max-width: 976px) {
+  .title-band h1 { font-size: 70px; }
+  .title-band { display: grid; align-items: center; min-height: 330px; padding: 0 20px 30px; }
+  .title-band.tall { padding: 230px 20px 130px; }
+}
+@media (max-width: 767px) {
+  .title-band, .title-band.tall { padding: 0 20px; }
+  .title-band h1 { font-size: 54px; }
+}
+
+/* ---------- About ---------- */
+
+.intro { max-width: 1140px; margin: 0 auto; padding: 80px 0; text-align: center; }
+.intro h2 { padding: 0 22% 4.4%; font-size: 36px; line-height: 44px; }
+
+/* Four photos per row on wide screens, one per row on phones. */
+.people { display: grid; grid-template-columns: repeat(4, 1fr); align-items: center; column-gap: 20px; max-width: 1140px; margin: 0 auto; }
+.people figure { display: flow-root; }
+.people img { margin: 0 auto; }
+.people .crop { height: 250px; object-fit: cover; }
+.people figcaption { margin: .5em 0 1em; text-align: center; }
+
+@media (max-width: 976px) {
+  .intro { max-width: 1024px; padding: 60px 48px 80px; }
+  .intro h2 { padding: 0 5%; }
+  .people { max-width: 1024px; }
+  .people .crop { height: auto; }
+}
+@media (max-width: 767px) {
+  .intro { padding: 50px 30px 80px; }
+  .intro h2 { padding: 0; font-size: 24px; line-height: 38px; letter-spacing: -1px; }
+  .people { display: block; padding-bottom: 20px; }
+  .people figure { margin-bottom: 20px; }
+  .people figure:nth-child(4) { margin-bottom: 0; }
+}
+
+/* ---------- Resources ---------- */
+
+.brochures { padding-top: calc(var(--h2) * 1.3); }
+.brochure { margin-bottom: 40px; text-align: center; }
+.brochure:last-child { margin-bottom: 0; }
+.brochure header { padding-bottom: 15px; color: #fff; }
+.brochure h2 { margin-bottom: 15px; font-family: Poppins, sans-serif; }
+.brochure p { font-family: Raleway, sans-serif; font-style: italic; }
+.brochure img { margin: 20px auto 0; }
+.homeowner header { background: var(--red); }
+.homeowner p { color: var(--tan); }
+.renter header { background: var(--gold); }
+.renter p { color: var(--navy); }
+
+/* ---------- Contact ---------- */
+
+.contact-email { padding: 140px 0 60px; color: var(--blue); text-align: center; }
+.contact-email h1 { font-size: 38px; letter-spacing: -2px; }
+.contact-house { padding: 60px 0 100px; background: var(--blue); color: #fff; text-align: center; }
+.contact-house > * { max-width: 1140px; margin: 0 auto; }
+.contact-house h2 { font-size: 35px; line-height: 1.25; letter-spacing: 0; }
+.contact-house img { max-width: min(100%, 1024px); margin: 45px auto; }
+.contact-house p { font: 400 22px/1.3 Raleway, sans-serif; letter-spacing: -2px; }
+
+@media (max-width: 976px) {
+  .contact-email { padding: 70px 15px 50px; }
+  .contact-house { padding: 80px 20px; }
+}
+@media (max-width: 921px) {
+  .contact-house h2 { font-size: 29.184px; }
+}
+@media (max-width: 767px) {
+  .contact-email { padding: 80px 20px 70px; }
+  .contact-house { padding: 50px 20px; }
+  .contact-house h2 { font-size: 36px; }
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer { padding: 30px 0; background: var(--navy); color: var(--gold); }
+.footer-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  column-gap: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.site-footer ul { display: flex; flex-wrap: wrap; margin-left: 40px; }
+.site-footer li { padding-right: 15px; }
+.site-footer nav a { color: var(--tan); }
+.site-footer nav a:hover { color: var(--gold); }
+.site-footer nav a[aria-current] { color: var(--blue); }
+.site-footer img { margin: 0 auto; }
+.site-footer p { margin-right: 40px; text-align: right; }
+
+@media (max-width: 921px) {
+  .site-footer { padding: 50px 20px 40px; }
+  .footer-row { display: block; }
+  .site-footer ul { justify-content: center; margin: 0; }
+  .site-footer li { padding: 0 20px; }
+  .site-footer img { margin: 40px auto 39px; }
+  .site-footer p { margin: 0; text-align: center; }
+}
+@media (max-width: 544px) {
+  .site-footer { padding: 35px 0 45px; }
+  .site-footer ul { display: block; text-align: center; }
+  .site-footer li { padding: 0 0 10px; }
+  .site-footer img { margin: 25px auto 35px; }
+}
+
+/* ---------- Back-to-top button ---------- */
+
+.back-to-top {
+  display: none;
+  position: fixed;
+  z-index: 4;
+  right: 30px;
+  bottom: 30px;
+  width: 44.1px;
+  height: 44.1px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+.back-to-top.show { display: grid; place-items: center; }
+.back-to-top:hover { background: var(--navy); }
+.back-to-top svg { width: 33.6px; height: 16px; fill: #fff; transform: translateY(-2.4px); }
+@media (max-width: 921px) {
+  .back-to-top svg { width: 21px; height: 13px; }
+}
