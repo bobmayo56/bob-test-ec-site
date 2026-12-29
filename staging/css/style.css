@@ -57,6 +57,7 @@ body {
   color: var(--navy);
   font: 400 var(--text)/1.7 Poppins, sans-serif;
   overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased; /* thinner text on Macs, same as the original */
 }
 
 h1, h2, h3, h4, p, figure, ul { margin: 0; padding: 0; }

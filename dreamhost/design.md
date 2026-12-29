@@ -134,6 +134,7 @@ The Resources title band is 458 px tall at 768 px; the one on About is 330 px.
 ### Fonts
 
 - The slanted brochure lines on Resources are **not** real Raleway Italic. That page never loads the italic font, so the browser slants the regular one. The real italic is about 4% narrower.
+- The theme sets `-webkit-font-smoothing: antialiased` on the page. Without it, all text looks slightly bolder on Macs, although its size and position stay the same.
 
 ### Behavior
 
