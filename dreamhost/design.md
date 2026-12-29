@@ -145,7 +145,7 @@ The Resources title band is 458 px tall at 768 px; the one on About is 330 px.
 
 ### Small quirks
 
-- The short line above the Freepik credit is `#0170b9`, a theme default that is not one of the site colors.
+- The short line above the Freepik credit is `#0170b9`, a theme default that is not one of the site colors. It is a 2px `double` border, so sharp (Retina) screens show two hairlines and it looks paler than a solid line. Its width is 12% of the window width minus 20px, even on wide screens.
 - Radhika's photo is stretched about 3% taller than it should be.
 - On phones, the Citizens' Climate Education logo makes the page 2 px wider than the screen, so it can scroll sideways slightly.
 
